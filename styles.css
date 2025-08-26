@@ -1,0 +1,210 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.logo-mario {
+    height: 150px;
+}
+
+.irmaos-mario {
+    height: 350px;
+}
+
+button {
+    color: white;
+    background-color: #c51111;
+    border-radius: 3px;
+    border: none;
+    width: 200px;
+    height: 40px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+button:hover {
+    background-color: #c45e5e;
+    transition: 0.25s background-color ease-in-out;
+}
+
+.caixa-mae {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 100vh;
+
+}
+
+.caixa-principal {
+    width: 40%;
+}
+
+.video-fundo {
+    position: fixed;
+    z-index: -1;
+    top: 0;
+}
+
+video {
+    min-height: 100%;
+    min-width: 100%;
+    position: fixed;
+    left: 0px;
+}
+
+.mascara {
+    height: 100vh;
+    width: 100vw;
+    background: linear-gradient(109deg, rgba(10, 12, 16, 0.99) 15%, rgba(10, 12, 16, 0.7) 50%, rgba(10, 12, 16, 0.99) 85%);
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+.caixa-principal p {
+    color: white;
+}
+
+.link-whatsapp img {
+    height: 60px;
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 5px;
+}
+
+.header img {
+    height: 60px;
+}
+
+.header a {
+    color: white;
+    cursor: pointer;
+}
+
+.header a:hover {
+    color: #c51111;
+    transition: 0.5s color ease-in-out;
+}
+
+.form-fale-conosco {
+    background-color: white;
+    display: flex;
+    margin: -140px;
+    gap: 20px;
+    flex-direction: column;
+    position: fixed;
+    top: 45%;
+    left: 50%;
+    transform: scale(0);
+    padding: 10px;
+    border-radius: 3px;
+    transition: 0.3s ease-out;
+}
+
+input {
+    height: 35px;
+    border-radius: 3px;
+    border: 1px solid gray;
+    padding-left: 10px;
+    outline-color: #ca152d;
+}
+
+textarea {
+    height: 100px;
+    width: 270px;
+    border-radius: 3px;
+    border: 1px solid gray;
+    padding-left: 10px;
+    outline-color: #ca152d;
+    padding-top: 8px;
+}
+
+.botao-form {
+    color: white;
+    background-color: #c51111;
+    border-radius: 3px;
+    border: none;
+    width: 200px;
+    height: 40px;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 0 auto;
+}
+
+.mascara-form {
+    visibility: hidden;
+    height: 100vh;
+    width: 100vw;
+    background: linear-gradient(109deg, rgba(10, 12, 16, 0.99) 15%, rgba(10, 12, 16, 0.7) 50%, rgba(10, 12, 16, 0.99) 85%);
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+@media(max-width: 506px) {
+
+    .mascara {
+        width: 100%;
+        height: 100%;
+    }
+
+    .mascara-form {
+        width: 100%;
+        height: 100%;
+    }
+
+    .caixa-principal {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        width: 80vw;
+    }
+
+    .caixa-mae {
+        display: flex;
+        flex-direction: column;
+        justify-content: none;
+    }
+
+    .caixa-principal p {
+        font-size: 14px;
+        text-align: center;
+    }
+
+    .irmaos-mario {
+        height: 290px;
+    }
+
+    .header a {
+        font-size: 15px;
+    }
+
+    .header {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        margin: 5px;
+    }
+}
+
+
+
+/*Inicial
+    left: 38%;
+    transform: scale(0);
+
+Final
+    left: 50%;
+    transform: translateX(-50%);
+    */
